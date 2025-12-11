@@ -1,0 +1,79 @@
+/* BODY setup */
+.app {
+  width: 100%;
+  min-height: 100vh;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s ease;
+}
+
+/* Dark Mode */
+.app.dark {
+  background: #1e1e1e;
+  color: white;
+}
+
+/* CONTAINER */
+.container {
+  text-align: center;
+}
+
+/* TITLE */
+.title {
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+/* Dark mode button */
+.darkBtn {
+  padding: 6px 12px;
+  background: white;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.app.dark .darkBtn {
+  background: #333;
+  color: white;
+  border-color: #444;
+}
+
+/* Cards container */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 260px);
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* Card style */
+.card {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: left;
+  transition: 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.app.dark .card {
+  background: #2b2b2b;
+  box-shadow: 0 4px 12px rgba(255,255,255,0.05);
+}
+
+/* Footer */
+footer {
+  margin-top: 25px;
+  font-size: 13px;
+  opacity: 0.8;
+}
